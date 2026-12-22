@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Nikunj Patel, P.Eng. — Mechanical product development, multiphysics simulation and engineering portfolio." />
+  <meta name="theme-color" content="#f7f9fc" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nikunj Patel, P.Eng. | Engineering Portfolio" />
+  <meta property="og:description" content="Product development, thermal-fluid engineering and CAE project portfolio." />
+  <title>Nikunj Patel, P.Eng. | Engineering Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/content.js" defer></script>
+  <script src="js/certificates.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#timeline">Skip to engineering timeline</a>
+  <div id="app" class="app-shell">
+    <header class="site-header">
+      <div class="wrap nav-line">
+        <a class="brand" href="#top" aria-label="Go to portfolio home"><span class="brand-mark">NP</span><span>ENGINEERING PORTFOLIO</span></a>
+        <nav aria-label="Main navigation" class="nav-links">
+          <a href="#about">About</a><a href="#timeline">Experience</a>
+          <button type="button" id="skills-nav" class="link-button">Technical skills</button>
+          <button type="button" id="cert-nav" class="link-button" aria-haspopup="dialog" aria-controls="certificates">Certificates</button><a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions"><button id="theme-toggle" class="icon-button" aria-label="Switch to dark mode" type="button" title="Toggle light/dark theme"><span id="theme-icon">☾</span></button><button id="mobile-menu" class="icon-button mobile-menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button></div>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero wrap" id="about" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> ENGINEERING · SIMULATION · INNOVATION</p>
+          <h1 id="hero-title">Nikunj Patel<span class="suffix">, P.Eng.</span></h1>
+          <h2 id="hero-role">Senior Simulation Engineer</h2>
+          <p class="specialties" id="hero-specialties"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <p class="hero-intro" id="hero-intro"></p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#timeline">Explore projects <span aria-hidden="true">↘</span></a><button class="btn btn-outline" id="skills-hero" type="button">Explore expertise <span aria-hidden="true">↗</span></button><a class="btn btn-subtle hidden" id="resume-link" href="#" download>Download résumé ↓</a></div>
+          <div class="hero-chips"><span>PRODUCT DEVELOPMENT</span><span>THERMAL & CFD</span><span>STRUCTURAL FEA</span><span>EV / HEV SYSTEMS</span></div>
+        </div>
+        <div class="hero-visual lifecycle-visual"><img src="assets/engineering-lifecycle.webp" alt="From Concept to Validated Product: Concept Generation, Engineering Design, CAE and Multiphysics, Testing and Validation. Illustrative stress contour and test/simulation correlation." width="1292" height="1218" /><i class="stress-scale" aria-hidden="true"></i></div>
+      </section>
+      <section class="section-divider wrap" aria-label="Career summary"><div class="stat"><strong>12+ YEARS</strong><span>ENGINEERING EXPERIENCE</span></div><div class="stat"><strong>CAE + DESIGN</strong><span>MULTIDISCIPLINARY EXPERTISE</span></div><div class="stat"><strong>CONCEPT → RELEASE</strong><span>FULL PRODUCT LIFECYCLE</span></div></section>
+      <section id="timeline" class="timeline-section wrap" aria-labelledby="timeline-title">
+        <div class="section-heading"><div><p class="eyebrow">01 / PROJECT EXPERIENCE</p><h2 id="timeline-title">Engineering journey</h2><p>Reverse chronological · Select a project to explore its technical story</p></div><button type="button" id="skills-section" class="section-action">View technical competencies ↗</button></div>
+        <div class="filter-bar" role="group" aria-label="Filter timeline by project type"><button data-filter="All" class="filter-button selected" type="button" aria-pressed="true">All projects</button><button data-filter="Professional" class="filter-button" type="button" aria-pressed="false">Professional</button><button data-filter="Research" class="filter-button" type="button" aria-pressed="false">Research</button><button data-filter="Early projects" class="filter-button" type="button" aria-pressed="false">Early projects</button></div>
+        <div id="timeline-list" class="timeline-list" aria-live="polite"></div>
+      </section>
+      <section id="contact" class="contact-section wrap" aria-labelledby="contact-title">
+  <p class="eyebrow">02 / CONNECT</p>
+  <h2 id="contact-title">Let's connect.</h2>
+  <p>Interested in discussing engineering challenges, product development or technical opportunities?</p>
+
+  <p style="text-align:center;">
+    <a href="mailto:nikunj.rb@gmail.com" style="color:inherit;">
+      nikunj.rb@gmail.com
+    </a>
+  </p>
+
+  <div id="contact-actions" class="contact-actions"></div>
+</section>
+    </main>
+    <footer class="site-footer"><div class="wrap"><span id="footer-name">Nikunj Patel, P.Eng.</span><span>Built for clarity, designed for engineering.</span><span id="copyright"></span></div></footer>
+  </div>
+  <div class="overlay" id="project-overlay" aria-hidden="true"><div class="overlay-backdrop" data-close="project"></div><section class="dialog project-dialog" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title" tabindex="-1"><button class="dialog-close" type="button" data-close="project" aria-label="Close project details">×</button><div id="project-dialog-content"></div></section></div>
+  <div class="overlay" id="skills-overlay" aria-hidden="true"><div class="overlay-backdrop" data-close="skills"></div><section class="dialog skills-dialog" role="dialog" aria-modal="true" aria-labelledby="skills-dialog-title" tabindex="-1"><div class="skills-dialog-head"><div><p class="eyebrow">ENGINEERING CAPABILITIES</p><h2 id="skills-dialog-title">Technical competencies</h2><p>Tools, methodologies and practical engineering applications</p></div><button class="dialog-close inline-close" type="button" data-close="skills" aria-label="Close technical competencies">×</button></div><div id="skills-dialog-content"></div></section></div>
+  <dialog id="certificates" aria-labelledby="cert-title">
+    <form class="skills-dialog-head" method="dialog">
+      <div><p class="eyebrow">PROFESSIONAL DEVELOPMENT</p><h2 id="cert-title">Certificates</h2></div>
+      <button class="dialog-close inline-close" aria-label="Close certificates" autofocus>×</button>
+    </form>
+    <div id="cert-list" role="region" tabindex="0" aria-label="Certificates, newest first"></div>
+  </dialog>
+  <dialog id="preview" aria-labelledby="preview-title"><form method="dialog"><h3 id="preview-title"></h3><button class="icon-button" aria-label="Close certificate">×</button></form><img alt=""></dialog>
+</body>
+</html>
